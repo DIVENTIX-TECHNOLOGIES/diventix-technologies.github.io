@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4096" height="2304" viewBox="0 0 4096 2304">
+        <defs>
+        <radialGradient id="c41_b_bg" cx="55%" cy="50%" r="68%">
+          <stop offset="0%" stop-color="#0A303A"/><stop offset="58%" stop-color="#030D12"/><stop offset="100%" stop-color="#030D12"/>
+        </radialGradient>
+        <linearGradient id="c41_b_g1" x1="0%" y1="100%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#10B981"/><stop offset="100%" stop-color="#2DD4BF"/>
+        </linearGradient>
+        <linearGradient id="c41_b_g2" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#ECFEFF"/><stop offset="100%" stop-color="#2DD4BF"/>
+        </linearGradient></defs>
+        <rect width="4096" height="2304" fill="url(#c41_b_bg)"/>
+        <g fill="#2DD4BF" opacity="0.2">
+          <rect x="2580" y="540" width="90" height="90" rx="14"/><rect x="2720" y="680" width="90" height="90" rx="14"/>
+          <rect x="2860" y="680" width="90" height="90" rx="14" opacity="0.6"/><rect x="3000" y="820" width="90" height="90" rx="14" opacity="0.9"/>
+          <rect x="3140" y="960" width="90" height="90" rx="14"/><rect x="3280" y="1100" width="90" height="90" rx="14"/>
+          <rect x="3000" y="1240" width="90" height="90" rx="14" opacity="0.7"/><rect x="2860" y="1380" width="90" height="90" rx="14"/></g>
+        <g transform="translate(260, 614)">
+          <g transform="scale(2.1)">
+          <g fill="#2DD4BF">
+            <rect x="128" y="200" width="18" height="18" rx="4" opacity="0.4"/><rect x="128" y="264" width="18" height="18" rx="4" opacity="0.4"/>
+            <rect x="158" y="168" width="22" height="22" rx="4" opacity="0.7"/><rect x="158" y="232" width="22" height="22" rx="4" opacity="0.75"/><rect x="158" y="296" width="22" height="22" rx="4" opacity="0.7"/>
+            <rect x="192" y="136" width="24" height="24" rx="4"/><rect x="192" y="168" width="24" height="24" rx="4"/><rect x="192" y="200" width="24" height="24" rx="4"/>
+            <rect x="192" y="232" width="24" height="24" rx="4"/><rect x="192" y="264" width="24" height="24" rx="4"/><rect x="192" y="296" width="24" height="24" rx="4"/>
+            <rect x="192" y="328" width="24" height="24" rx="4"/><rect x="192" y="352" width="24" height="24" rx="4"/>
+          </g>
+          <path d="M 228 136 L 266 136 C 348 136 390 186 390 256 C 390 326 348 376 266 376 L 228 376 L 228 332 L 264 332 C 314 332 342 302 342 256 C 342 210 314 180 264 180 L 228 180 Z" fill="url(#c41_b_g1)"/></g>
+          <text x="940" y="540" fill="#F8FAFC" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="198" font-weight="700" letter-spacing="22">DIVENTIX</text>
+          <text x="952" y="664" fill="#2DD4BF" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="68" font-weight="500" letter-spacing="38">TECHNOLOGIES</text>
+        </g>
+      </svg>
