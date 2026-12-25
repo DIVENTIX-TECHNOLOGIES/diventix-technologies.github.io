@@ -1,5 +1,6 @@
 :root{color-scheme:dark;--bg:#030d12;--bg2:#071a22;--card:#0a1c25;--line:#16343f;--text:#eef6f6;--body:#c5d6da;--muted:#9db4bb;--accent:#2dd4bf;--on:#03120f;--font:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--head:"Space Grotesk",Inter,system-ui,sans-serif}
-body.game{--accent:#4aa3ff;--on:#06111a}
+/* Game pages: the content takes the game's default (Sunset) palette; header and footer keep the DIVENTIX brand colours. */
+body.game main{--accent:#ff6b57;--accent2:#ffb347;--on:#2a0f14}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 var(--font)}
@@ -43,7 +44,7 @@ section{padding:56px 0}
 .cta{padding:40px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
 .cta h2{font-size:1.8rem}
 /* game */
-.ghero{padding:64px 0 32px;background:radial-gradient(800px 340px at 70% 0,rgba(74,163,255,.22),transparent 70%)}
+.ghero{padding:64px 0 32px;background:radial-gradient(760px 340px at 72% 0,rgba(255,107,87,.26),transparent 70%),radial-gradient(620px 300px at 12% 10%,rgba(138,43,134,.30),transparent 70%)}
 .ghero .wrap{display:flex;align-items:center;gap:32px;flex-wrap:wrap}
 .ghero img{width:128px;height:128px;border-radius:30px;border:1px solid var(--line)}
 .ghero h1{font-size:clamp(2.3rem,6vw,3.25rem)}
@@ -54,7 +55,7 @@ ul.tick li{padding:4px 0 4px 26px;position:relative}
 ul.tick li::before{content:"";position:absolute;left:3px;top:14px;width:9px;height:9px;border-radius:50%;background:var(--accent)}
 .chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
 .chips li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 18px}
-.closer{padding:40px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px;background:linear-gradient(135deg,#0f4268,var(--card))}
+.closer{padding:40px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px;background:linear-gradient(135deg,#5a1f5e,var(--card))}
 .closer h2{font-size:1.9rem}
 /* doc */
 .docgrid{display:grid;grid-template-columns:240px 1fr;gap:48px;padding-top:48px;padding-bottom:64px;align-items:start}
@@ -81,3 +82,21 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 .callout{padding:22px 24px;margin:22px 0 8px}
 .callout ul{margin-top:8px}
 .toc{max-height:calc(100vh - 120px);overflow:auto}
+
+/* Pivot Road page */
+.ghero .tag2{color:var(--accent2)}
+.gallery{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 14px}
+.gallery img{flex:0 0 auto;height:min(62vh,540px);width:auto;aspect-ratio:9/16;border-radius:22px;border:1px solid var(--line);scroll-snap-align:start;background:var(--card)}
+.worlds{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.world{overflow:hidden;display:flex;flex-direction:column}
+.world .sw{height:84px;background:linear-gradient(180deg,var(--w1),var(--w2) 60%,var(--w3))}
+.world .tx{padding:16px 16px 18px}
+.world h3{font-size:1.1rem;color:var(--text)}
+.world p{color:var(--muted);font-size:.92rem;margin-top:6px;line-height:1.5}
+.tag{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--on);background:var(--accent);border-radius:999px;padding:2px 9px;margin-left:8px;vertical-align:middle;font-family:var(--font);font-weight:700}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.facts .card{padding:18px 20px;display:flex;flex-direction:column;gap:4px}
+.facts b{color:var(--muted);font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.facts span{font-family:var(--head);font-size:1.15rem}
+@media(max-width:900px){.worlds{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.worlds{grid-template-columns:1fr}.gallery img{height:460px}}
